@@ -17,6 +17,8 @@
 - 7ème année de base
 - 8ème année de base
 - 9ème année de base
+- 1ère année secondaire
+- 2ère année secondaire
 
 ### 2. Dessin technique
 - Projection orthogonale
